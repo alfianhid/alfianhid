@@ -1,35 +1,38 @@
-# Hey, I'm Alfian 👋
+### Hi, I'm Alfian Hidayatulloh
 
-**AI Data Engineer · Solutions Architect · Cloud Engineer**
+**Data Engineer** with 4+ years of production experience designing cloud data platforms, automated ETL/ELT pipelines, and governed analytics infrastructure across enterprise FMCG media, legal tech, and banking.
 
-A results-driven Data Engineer with 3+ years of experience building scalable data infrastructure and ETL pipelines across banking, legal tech, and media industries. I specialize in transforming complex data challenges into elegant, automated solutions that drive business intelligence and operational efficiency.
-
-[About me](https://alfianhidayatulloh.com/about)
-
-## 🚀 What I Do
-
-I design and develop production-grade data pipelines using modern data stack tools (Apache Airflow, dbt, Apache Kafka) across multi-cloud environments (GCP, AWS, Azure). My work focuses on ensuring data quality, optimizing processing efficiency, and building infrastructure that scales with business needs.
-
-## 🛠 Tech Stack
-
-![Claude](https://img.shields.io/badge/Claude-191919?style=flat&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=flat&logo=airtable&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat&logo=make&logoColor=white)
-
-## 📜 Certifications
-
-**coming soon...**
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alfianhid)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@alfianhidayatulloh.com)
+- **Current focus:** Cloud data warehousing (GCP & BigQuery), columnar serving layers (Parquet + DuckDB), Infrastructure as Code (Terraform), automated data quality (`dbt tests`), and AI-assisted data engineering workflows.
+- **Scale & ownership:** Operating daily production pipelines processing **50M+ rows across 10+ brands**, building governed parameterized SQL APIs, and architecting greenfield GCP/Airflow/dbt platforms.
+- **Portfolio:** [alfianh.id](https://alfianh.id)
+- **LinkedIn:** [linkedin.com/in/alfianhid](https://www.linkedin.com/in/alfianhid)
+- **Email:** hidayatullohalfian@gmail.com
 
 ---
 
-💼 **Open to remote roles in APAC** — AI Data Engineer, Solutions Architect, Cloud Engineer
+### Production Tech Stack
+
+| Layer | Technologies |
+|---|---|
+| **Languages & Querying** | Python, SQL (BigQuery, Hive, Teradata, Parameterized SQL), Bash/Linux, Go |
+| **Warehousing & Serving** | Google BigQuery, DuckDB, Apache Parquet, Cloudera / Apache Hive |
+| **Orchestration & Processing** | Apache Airflow, dbt (`dbt tests`), Apache Spark, REST APIs |
+| **Cloud & Infrastructure** | GCP (BigQuery, Cloud Run, Vertex AI Workbench), Microsoft Azure, Terraform, Docker, Git |
+| **BI & Analytics** | Power BI, Looker Studio, Power Query, Power Automate |
+
+---
+
+### Certifications
+
+- **DataCamp** — Data Engineer Associate
+- **Astronomer** — Certification for Apache Airflow Fundamentals
+- **Google Cloud** — Streaming Analytics into BigQuery | Share Data Using Google Data Cloud
+- **Alibaba Cloud** — Certified Professional (Big Data)
+- **AWS** — Cloud Practitioner Essentials
+
+---
+
+### Highlighted Engineering Work
+
+- **[Karaka (Kohu) — Meta Global AI Developer Hackathon](https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery/5251):** Organizational knowledge & spend Q&A system evaluated at **96/100 pass rate** across 20 frozen questions (5 runs each) and **zero data leaks across 74 access-control checks**.
+- *Check my pinned repositories below for reference architectures covering BigQuery/DuckDB serving layers, Airflow + dbt + Terraform pipelines, and backend engineering.*
