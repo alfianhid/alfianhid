@@ -24,11 +24,10 @@
 
 ### Certifications
 
-- **DataCamp** — Data Engineer Associate
-- **Astronomer** — Certification for Apache Airflow Fundamentals
-- **Google Cloud** — Streaming Analytics into BigQuery | Share Data Using Google Data Cloud
+- **DataCamp** — Data Engineer Professional
+- **Astronomer** — Certification for Apache Airflow (Fundamentals, DAG Authoring, AI Orchestration)
+- **Google Cloud** — Data Engineer Professional
 - **Alibaba Cloud** — Certified Professional (Big Data)
-- **AWS** — Cloud Practitioner Essentials
 
 ---
 
